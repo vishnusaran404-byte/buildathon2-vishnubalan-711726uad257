@@ -19,7 +19,7 @@ def hello(name):
     return f"<h1>Hello, {name}! 👋</h1><a href='/'>Home</a>"
 @app.route("/sign", methods=["POST"])
 def sign():
-    name = request.form.get("name", "").strip()
+     name = request.form.get("name", "").strip()
     message = request.form.get("message", "").strip()
     if name and message:
         messages.append({"name": name, "message": message})
